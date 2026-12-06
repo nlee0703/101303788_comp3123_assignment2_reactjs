@@ -1,0 +1,9 @@
+node_modules/
+.env
+dist/
+
+# Logs and uploaded user files are not committed (the folders are kept with .gitkeep)
+backend/logs/*
+!backend/logs/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
